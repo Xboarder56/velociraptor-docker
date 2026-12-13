@@ -15,6 +15,6 @@ TRIAGE_WINDOWS_TARGETS_SHA256=832b00bd3a1f4646b127f359091e3d0c4da8bf8fde38bae7ec
 # Dockerfile extracts the curated definitions listed in SIGMA_ARTIFACTS
 # ("<file in the pack>:<artifact name>"; edit this list to bundle more).
 SIGMA_ARTIFACTS="Windows.Sigma.Triage:Windows.Sigma.Triage Windows.Sigma.BaseVQL:Windows.Sigma.BaseVQL Linux.Sigma.Triage:Linux.Sigma.Triage Linux.Sigma.Base:Linux.Sigma.Base MacOS.Sigma.Triage:MacOS.Sigma.Triage MacOS.Sigma.BaseVQL:MacOS.Sigma.BaseVQL Velociraptor.Hayabusa.Rules:Windows.Hayabusa.Rules Windows.Sigma.Base:Windows.Sigma.Base Velociraptor-Hayabusa-Monitoring:Windows.Hayabusa.Monitoring Windows.Sigma.BaseEvents:Windows.Sigma.BaseEvents"
-SIGMA_SOURCE_COMMIT=5d674dc278b9513165c0b6a124c387e822608777
-SIGMA_ARTIFACTS_URL=https://raw.githubusercontent.com/Velocidex/velociraptor-sigma-rules/5d674dc278b9513165c0b6a124c387e822608777/artifacts/Velociraptor.Sigma.Artifacts.zip
-SIGMA_ARTIFACTS_SHA256=86646d49d8b4c8ee630975009346a58bb55e9583f34b2184f78c3c6e29ad75eb
+SIGMA_SOURCE_COMMIT=b539e438e1be341fe675a25f702cdaa7b81589c6
+SIGMA_ARTIFACTS_URL=https://raw.githubusercontent.com/Velocidex/velociraptor-sigma-rules/b539e438e1be341fe675a25f702cdaa7b81589c6/artifacts/Velociraptor.Sigma.Artifacts.zip
+SIGMA_ARTIFACTS_SHA256=9c1a07c4391f1d0975dcc116bc1533ae732603d7945f52d4c6ac08ab1f3e55b8
