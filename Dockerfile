@@ -1,6 +1,6 @@
 # Base image pinned by digest (Dependabot keeps it current). CI reads the
 # first FROM line to record the base image name and digest in the labels.
-FROM ubuntu:26.04@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db AS sigma
+FROM ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd AS sigma
 
 # Velocidex Sigma / Hayabusa pack, pinned by artifacts.lock. Extracted in this
 # throwaway stage so the runtime image needs no unzip. SIGMA_ARTIFACTS lists
@@ -25,7 +25,7 @@ RUN set -eux; \
     done; \
     ls -l /out
 
-FROM ubuntu:26.04@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db
+FROM ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 
 ARG VELOX_VERSION
 ARG TARGETARCH
