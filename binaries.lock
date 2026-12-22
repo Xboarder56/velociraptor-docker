@@ -16,24 +16,24 @@
 # Keys: LINUX_AMD64, LINUX_ARM64, LINUX_AMD64_MUSL, DARWIN_AMD64, DARWIN_ARM64,
 #       WINDOWS_EXE, WINDOWS_MSI
 
-LINUX_AMD64_VERSION=v0.77.5
-LINUX_AMD64_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.5/velociraptor-v0.77.5-linux-amd64.gz
-LINUX_AMD64_SHA256=41cc22064053d274c3546055689712969f7ddfcf430886ffbdecc6de32af709e
-LINUX_ARM64_VERSION=v0.77.5
-LINUX_ARM64_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.5/velociraptor-v0.77.5-linux-arm64.gz
-LINUX_ARM64_SHA256=662f607814fb4d94c03adbf0443e3d2beaa224bdd9044df5df2304fa040b1ca2
-LINUX_AMD64_MUSL_VERSION=v0.77.5
-LINUX_AMD64_MUSL_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.5/velociraptor-v0.77.5-linux-amd64-musl.gz
-LINUX_AMD64_MUSL_SHA256=f7f65788c8d5f0b5f3c1846d58185811847fc2bfb642968f7f872db6c33a7868
-DARWIN_AMD64_VERSION=v0.77.5
-DARWIN_AMD64_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.5/velociraptor-v0.77.5-darwin-amd64.gz
-DARWIN_AMD64_SHA256=b5d57aa0de41fc4d54933442483ccdf592ca10652f79ce82713bff8a28917b28
-DARWIN_ARM64_VERSION=v0.77.5
-DARWIN_ARM64_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.5/velociraptor-v0.77.5-darwin-arm64.gz
-DARWIN_ARM64_SHA256=703f97812c4a2aebcc110d9cef574c1ef82c35a6f1b26c95b8714a911a13d7a3
-WINDOWS_EXE_VERSION=v0.77.5
-WINDOWS_EXE_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.5/velociraptor-v0.77.5-windows-amd64.exe.gz
-WINDOWS_EXE_SHA256=5e3206ba3d1e2dd51aec74ba3e879e8bc9a2c4af91f1c085edd53b314541ea11
-WINDOWS_MSI_VERSION=v0.77.5
-WINDOWS_MSI_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.5/velociraptor-v0.77.5-windows-amd64.msi
-WINDOWS_MSI_SHA256=e59fbd100406d9dcc1568532b6584c6281a2855cbe0bd0b3fe03ce8228b9d833
+LINUX_AMD64_VERSION=v0.77.6
+LINUX_AMD64_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.6/velociraptor-v0.77.6-linux-amd64.gz
+LINUX_AMD64_SHA256=6ee4889530aa4fff2d333e6908d0fa67b72c40f6a95782d4d7721dd25c3fea49
+LINUX_ARM64_VERSION=v0.77.6
+LINUX_ARM64_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.6/velociraptor-v0.77.6-linux-arm64.gz
+LINUX_ARM64_SHA256=2249b5313b2f945465ce459159181d08839f760baa26f87900c79cb56b7744c2
+LINUX_AMD64_MUSL_VERSION=v0.77.6
+LINUX_AMD64_MUSL_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.6/velociraptor-v0.77.6-linux-amd64-musl.gz
+LINUX_AMD64_MUSL_SHA256=468ad9e708e30155d3616d02ab50d9e5031d2b28b42cf6c456cc6761b43fbf5d
+DARWIN_AMD64_VERSION=v0.77.6
+DARWIN_AMD64_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.6/velociraptor-v0.77.6-darwin-amd64.gz
+DARWIN_AMD64_SHA256=270751338f37a3fbdd8ff848ea9f655c2ae64024387367baf79e62d03c2fd464
+DARWIN_ARM64_VERSION=v0.77.6
+DARWIN_ARM64_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.6/velociraptor-v0.77.6-darwin-arm64.gz
+DARWIN_ARM64_SHA256=7ba49e9a08eed1977616a63552bc419b6476f5ff1553c2c459af1c48bd90df64
+WINDOWS_EXE_VERSION=v0.77.6
+WINDOWS_EXE_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.6/velociraptor-v0.77.6-windows-amd64.exe.gz
+WINDOWS_EXE_SHA256=851ea6880337a2a62b76abe43d5ce72bdbbbbf26c421db5c1e4253d70c31b1b6
+WINDOWS_MSI_VERSION=v0.77.6
+WINDOWS_MSI_URL=https://github.com/Velocidex/velociraptor/releases/download/v0.77.6/velociraptor-v0.77.6-windows-amd64.msi
+WINDOWS_MSI_SHA256=7487b94a488d4a193e170de19f7cba3a12ade3255319eb5c187abf0a04166e75
