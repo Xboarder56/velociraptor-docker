@@ -4,11 +4,11 @@
 # GitHub Pages branch. URLs contain an immutable commit and every definition
 # is verified during the image build.
 
-TRIAGE_SOURCE_COMMIT=5433d8792d931a1c4577cdff5f01226fac7ea6e2
-TRIAGE_LINUX_UAC_URL=https://raw.githubusercontent.com/Velocidex/velociraptor-triage-collector/5433d8792d931a1c4577cdff5f01226fac7ea6e2/docs/linux.triage.uac/Linux.Triage.UAC.yaml
-TRIAGE_LINUX_UAC_SHA256=ae3ad273e33e03048a5bc78e71a496ac0e3bb6707bc9bbf1917999bb4f0dc4c5
-TRIAGE_WINDOWS_TARGETS_URL=https://raw.githubusercontent.com/Velocidex/velociraptor-triage-collector/5433d8792d931a1c4577cdff5f01226fac7ea6e2/docs/windows.triage.targets/Windows.Triage.Targets.yaml
-TRIAGE_WINDOWS_TARGETS_SHA256=a35881228892a84946082f1bb8a595437c0723d982532e96d5ad2818088a0f1a
+TRIAGE_SOURCE_COMMIT=e699deae1fad28df5b81a858d6db1ece5675bb6e
+TRIAGE_LINUX_UAC_URL=https://raw.githubusercontent.com/Velocidex/velociraptor-triage-collector/e699deae1fad28df5b81a858d6db1ece5675bb6e/docs/linux.triage.uac/Linux.Triage.UAC.yaml
+TRIAGE_LINUX_UAC_SHA256=f10758587fa4860243f3749feb49059a88c84a511888cb98dcdb0d0922328d1d
+TRIAGE_WINDOWS_TARGETS_URL=https://raw.githubusercontent.com/Velocidex/velociraptor-triage-collector/e699deae1fad28df5b81a858d6db1ece5675bb6e/docs/windows.triage.targets/Windows.Triage.Targets.yaml
+TRIAGE_WINDOWS_TARGETS_SHA256=bbe2d9d561478395f1bfed4b5cdfd50a00f669f2bb2d2495586ff36978c9703e
 
 # Velocidex Sigma / Hayabusa artifact pack (gh-pages build of
 # Velocidex/velociraptor-sigma-rules), pinned to an immutable commit. The
