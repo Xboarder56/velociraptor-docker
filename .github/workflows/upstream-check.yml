@@ -379,7 +379,9 @@ jobs:
           old_url="$(sed -n 's/^LINUX_AMD64_URL=//p' binaries.lock)"
           new_url="$(sed -n 's/^LINUX_AMD64_URL=//p' .upstream-check/binaries.lock.new)"
           rc=0
+          compared=true
           if [ "$old_url" = "$new_url" ]; then
+            compared=false
             echo "Server binary unchanged; no config comparison needed." > config-drift.md
           else
             scripts/config-drift.sh "$old_url" "$new_url" config-drift.md || rc=$?
@@ -398,8 +400,14 @@ jobs:
             echo "DRIFT_EOF"
           } >> "$GITHUB_OUTPUT"
           # Committed with the bump (docs/config-drift/<version>.md) so the
-          # report is reviewed in the PR diff and kept in the history.
-          mv config-drift.md .upstream-check/config-drift.md
+          # report is reviewed in the PR diff and kept in the history. A rebuild
+          # of the same release (v0.77.6-2) has nothing to compare, so it must not
+          # replace the report written when that release first came in.
+          if [ "$compared" = true ]; then
+            mv config-drift.md .upstream-check/config-drift.md
+          else
+            rm config-drift.md
+          fi
 
       - name: Apply changes to repo
         if: steps.decide.outputs.changed == 'true'
@@ -443,7 +451,7 @@ jobs:
 
             ${{ steps.drift.outputs.report }}
 
-            (Also committed as `docs/config-drift/${{ steps.decide.outputs.new_velox_version }}.md`.)
+            (The report for this release is `docs/config-drift/${{ steps.decide.outputs.new_velox_version }}.md`.)
           labels: ${{ steps.drift.outputs.labels }}
           delete-branch: true
 
